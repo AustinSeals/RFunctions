@@ -37,7 +37,7 @@ tryCatch({
   # 3. Clean up the zip file after extraction
   file.remove(dest_file)
   # 4. List files
-  list.files("RFunctions-main")
+  order(list.files("RFunctions-main" , full.names = T))
 }, error = function(e) {
   message("Error: Failed to download or unzip the repository.")
 })
